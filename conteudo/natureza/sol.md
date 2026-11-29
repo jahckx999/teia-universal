@@ -131,7 +131,7 @@ Muitas tradições não "adoravam uma bola de fogo", como às vezes se diz. Elas
 :::
 
 :::atencao Cuidado com o Sol — e com promessas
-**Nunca olhe diretamente para o Sol**, nem durante eclipses, sem filtro certificado para observação solar: a luz pode causar lesão permanente na retina. Óculos escuros comuns não protegem. Desconfie de práticas como o *sungazing* ("olhar o Sol" por longos períodos) e de quem afirma que é possível **viver só de luz, sem comer** — isso é perigoso e já causou mortes. Use protetor solar, evite o sol forte do meio do dia e siga sempre a orientação de profissionais de saúde. E cuidado com "ativações solares" pagas que prometem cura ou prosperidade.
+**Nunca olhe diretamente para o Sol**, nem durante [[natureza/eclipses|eclipses]], sem filtro certificado para observação solar: a luz pode causar lesão permanente na retina. Óculos escuros comuns não protegem. Desconfie de práticas como o *sungazing* ("olhar o Sol" por longos períodos) e de quem afirma que é possível **viver só de luz, sem comer** — isso é perigoso e já causou mortes. Use protetor solar, evite o sol forte do meio do dia e siga sempre a orientação de profissionais de saúde. E cuidado com "ativações solares" pagas que prometem cura ou prosperidade.
 :::
 
 :::pratica Saudação simples ao nascer do dia

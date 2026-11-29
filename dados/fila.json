@@ -954,10 +954,11 @@
    "id": "natureza/eclipses",
    "titulo": "Eclipses",
    "tipo": "subtema",
-   "status": "pendente",
+   "status": "publicado",
    "prioridade": "alta",
    "pedido": 3,
-   "ordem": 15
+   "ordem": 15,
+   "publicadoEm": "2026-11-29"
   },
   {
    "id": "natureza/fenomenos-no-interior-da-terra",
@@ -1400,6 +1401,24 @@
   {
    "id": "natureza/secas",
    "titulo": "Secas: ciência, sertão e resiliência",
+   "tipo": "subtema",
+   "status": "pendente"
+  },
+  {
+   "id": "natureza/auroras",
+   "titulo": "Auroras: luzes do polo, ciência e mitos",
+   "tipo": "subtema",
+   "status": "pendente"
+  },
+  {
+   "id": "natureza/cometas",
+   "titulo": "Cometas: visitantes de gelo e presságios",
+   "tipo": "subtema",
+   "status": "pendente"
+  },
+  {
+   "id": "natureza/mares-oceanicas",
+   "titulo": "Marés: o ritmo da Lua nas águas",
    "tipo": "subtema",
    "status": "pendente"
   }
