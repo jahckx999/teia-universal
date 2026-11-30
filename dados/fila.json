@@ -964,10 +964,11 @@
    "id": "natureza/fenomenos-no-interior-da-terra",
    "titulo": "Fenômenos no interior da Terra",
    "tipo": "subtema",
-   "status": "pendente",
+   "status": "publicado",
    "prioridade": "alta",
    "pedido": 3,
-   "ordem": 16
+   "ordem": 16,
+   "publicadoEm": "2026-11-30"
   },
   {
    "id": "natureza/cataclismos",
