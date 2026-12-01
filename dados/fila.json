@@ -974,7 +974,8 @@
    "id": "natureza/cataclismos",
    "titulo": "Cataclismos",
    "tipo": "subtema",
-   "status": "pendente",
+   "status": "publicado",
+   "publicadoEm": "2026-12-01",
    "prioridade": "alta",
    "pedido": 3,
    "ordem": 17
