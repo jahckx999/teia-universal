@@ -984,7 +984,8 @@
    "id": "natureza/tsunamis",
    "titulo": "Tsunamis",
    "tipo": "subtema",
-   "status": "pendente",
+   "status": "publicado",
+   "publicadoEm": "2026-12-02",
    "prioridade": "alta",
    "pedido": 3,
    "ordem": 18
