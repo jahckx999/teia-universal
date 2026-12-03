@@ -994,7 +994,8 @@
    "id": "natureza/terremotos",
    "titulo": "Terremotos",
    "tipo": "subtema",
-   "status": "pendente",
+   "status": "publicado",
+   "publicadoEm": "2026-12-03",
    "prioridade": "alta",
    "pedido": 3,
    "ordem": 19
