@@ -1004,7 +1004,8 @@
    "id": "natureza/maremotos",
    "titulo": "Maremotos",
    "tipo": "subtema",
-   "status": "pendente",
+   "status": "publicado",
+   "publicadoEm": "2026-12-04",
    "prioridade": "alta",
    "pedido": 3,
    "ordem": 20
