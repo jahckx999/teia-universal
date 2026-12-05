@@ -1014,10 +1014,11 @@
    "id": "natureza/tornados",
    "titulo": "Tornados",
    "tipo": "subtema",
-   "status": "pendente",
+   "status": "publicado",
    "prioridade": "alta",
    "pedido": 3,
-   "ordem": 21
+   "ordem": 21,
+   "publicadoEm": "2026-12-05"
   },
   {
    "id": "natureza/furacoes",
