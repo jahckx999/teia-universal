@@ -50,7 +50,7 @@ Do espanto nasceram mitos, orações e festas. Da pergunta nasceu a ciência. Es
 
 A palavra *fenômeno* vem do grego *phainómenon*, "aquilo que aparece", "aquilo que se mostra". Um fenômeno natural é, portanto, um acontecimento que se mostra a nós e que é produzido pelas forças da natureza, sem intervenção humana direta.
 
-Essa definição é bem ampla. Inclui coisas pequenas e diárias, como o **orvalho**, a **neblina** ou o pôr do sol avermelhado. E inclui coisas raras e poderosas, como **erupções vulcânicas**, **terremotos** e **furacões**. Inclui o que acontece no ar, na água, debaixo da terra, no céu e até dentro dos seres vivos.
+Essa definição é bem ampla. Inclui coisas pequenas e diárias, como o **orvalho**, a **neblina** ou o pôr do sol avermelhado. E inclui coisas raras e poderosas, como **erupções vulcânicas**, [[natureza/terremotos|terremotos]] e [[natureza/furacoes|furacões]]. Inclui o que acontece no ar, na água, debaixo da terra, no céu e até dentro dos seres vivos.
 
 O primeiro grande esforço ocidental de organizar esses acontecimentos foi o tratado **Meteorologica**, de **Aristóteles**, escrito por volta de 340 a.C. Para os gregos, *meteoros* eram "as coisas do alto". Por isso Aristóteles colocou no mesmo livro ventos, chuvas, raios, arco-íris, cometas e até terremotos — que ele atribuía a ventos presos dentro da terra. Muitas explicações dele não se sustentaram, mas a palavra ficou: até hoje chamamos de **meteorologia** a ciência do tempo e da atmosfera.
 

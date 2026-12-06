@@ -1024,10 +1024,11 @@
    "id": "natureza/furacoes",
    "titulo": "Furacões",
    "tipo": "subtema",
-   "status": "pendente",
+   "status": "publicado",
    "prioridade": "alta",
    "pedido": 3,
-   "ordem": 22
+   "ordem": 22,
+   "publicadoEm": "2026-12-06"
   },
   {
    "id": "natureza/ciclones",
@@ -1425,6 +1426,24 @@
   {
    "id": "natureza/mares-oceanicas",
    "titulo": "Marés: o ritmo da Lua nas águas",
+   "tipo": "subtema",
+   "status": "pendente"
+  },
+  {
+   "id": "natureza/ventos",
+   "titulo": "Ventos: alísios, brisas e as correntes do céu",
+   "tipo": "subtema",
+   "status": "pendente"
+  },
+  {
+   "id": "natureza/moncoes",
+   "titulo": "Monções: as chuvas que mudam de direção",
+   "tipo": "subtema",
+   "status": "pendente"
+  },
+  {
+   "id": "natureza/granizo",
+   "titulo": "Granizo: o gelo que cai das tempestades",
    "tipo": "subtema",
    "status": "pendente"
   }
