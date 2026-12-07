@@ -1034,10 +1034,11 @@
    "id": "natureza/ciclones",
    "titulo": "Ciclones",
    "tipo": "subtema",
-   "status": "pendente",
+   "status": "publicado",
    "prioridade": "alta",
    "pedido": 3,
-   "ordem": 23
+   "ordem": 23,
+   "publicadoEm": "2026-12-07"
   },
   {
    "id": "natureza/el-nino",
